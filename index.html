@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Father's Day ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(-45deg,#081b29,#0d2d44,#173f5f,#102a43);
+  background-size:400% 400%;
+  animation:bgMove 12s ease infinite;
+  color:white;
+  overflow-x:hidden;
+}
+
+@keyframes bgMove{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+#particles{
+  position:fixed;
+  width:100%;
+  height:100%;
+  z-index:-1;
+}
+
+.particle{
+  position:absolute;
+  color:rgba(255,255,255,0.2);
+  animation:float linear infinite;
+}
+
+@keyframes float{
+  from{
+    transform:translateY(100vh);
+  }
+  to{
+    transform:translateY(-100px);
+  }
+}
+
+.hero{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+
+.hero-card{
+  text-align:center;
+}
+
+.dad-photo{
+  width:240px;
+  height:240px;
+  border-radius:50%;
+  object-fit:cover;
+  border:5px solid gold;
+  box-shadow:0 0 40px rgba(255,215,0,.6);
+  margin-bottom:25px;
+}
+
+h1{
+  font-size:4rem;
+  margin-bottom:10px;
+}
+
+#typing{
+  font-size:1.2rem;
+  min-height:40px;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:25px;
+  text-decoration:none;
+  color:black;
+  background:gold;
+  padding:14px 28px;
+  border-radius:40px;
+  font-weight:600;
+  transition:.3s;
+}
+
+.btn:hover{
+  transform:translateY(-5px);
+}
+
+section{
+  padding:100px 10%;
+}
+
+h2{
+  text-align:center;
+  margin-bottom:40px;
+  font-size:2.5rem;
+}
+
+.glass-card{
+  backdrop-filter:blur(18px);
+  background:rgba(255,255,255,0.08);
+  border:1px solid rgba(255,255,255,0.2);
+  padding:35px;
+  border-radius:25px;
+  max-width:900px;
+  margin:auto;
+}
+
+.lessons{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.lesson{
+  backdrop-filter:blur(15px);
+  background:rgba(255,255,255,.08);
+  padding:25px;
+  border-radius:20px;
+  text-align:center;
+  transition:.3s;
+}
+
+.lesson:hover{
+  transform:translateY(-10px);
+  box-shadow:0 15px 30px rgba(0,0,0,.3);
+}
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+}
+
+.memory{
+  overflow:hidden;
+  border-radius:20px;
+  position:relative;
+}
+
+.memory img{
+  width:100%;
+  height:320px;
+  object-fit:cover;
+  transition:.6s;
+}
+
+.memory:hover img{
+  transform:scale(1.15);
+}
+
+.memory span{
+  position:absolute;
+  bottom:0;
+  width:100%;
+  background:rgba(0,0,0,.7);
+  padding:15px;
+}
+
+.letter{
+  line-height:2;
+}
+
+#surpriseBtn{
+  display:block;
+  margin:40px auto;
+  padding:16px 35px;
+  border:none;
+  border-radius:40px;
+  background:gold;
+  color:black;
+  font-weight:700;
+  cursor:pointer;
+  font-size:1rem;
+}
+
+footer{
+  text-align:center;
+  padding:40px;
+}
+
+#modal{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.8);
+  display:none;
+  justify-content:center;
+  align-items:center;
+}
+
+.modal-content{
+  background:white;
+  color:black;
+  max-width:500px;
+  padding:40px;
+  border-radius:25px;
+  text-align:center;
+}
+
+#closeModal{
+  margin-top:20px;
+  padding:12px 25px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+}
+
+.reveal{
+  opacity:0;
+  transform:translateY(60px);
+  transition:1s;
+}
+
+.reveal.active{
+  opacity:1;
+  transform:translateY(0);
+}
+
+@media(max-width:768px){
+  h1{
+    font-size:2.5rem;
+  }
+
+  .dad-photo{
+    width:180px;
+    height:180px;
+  }
+}
+</style>
+</head>
+<body>
+
+<div id="particles"></div>
+
+<section class="hero">
+  <div class="hero-card">
+
+    <!-- Replace the image URL below with your father's photo -->
+    <img
+      src="dad4.jpg"
+      alt="Dad"
+      class="dad-photo"
+    >
+
+    <h1>Happy Father's Day ❤️</h1>
+
+    <p id="typing"></p>
+
+    <a href="#about" class="btn">
+      Explore Memories ↓
+    </a>
+
+  </div>
+</section>
+
+<section id="about" class="reveal">
+  <h2>My Hero</h2>
+
+  <div class="glass-card">
+    <p>
+      Appa you are my Hero, first Teacher, Strong supporter, role model and also who believe on ourselves than us.I love you once again Happy Father's Day❤️
+    </p>
+  </div>
+</section>
+
+<section class="reveal">
+  <h2>10 Things I Liked and Learned From You</h2>
+
+  <div class="lessons">
+
+    <div class="lesson">💪 Work Hard</div>
+    <div class="lesson">🤝 Respect Everyone</div>
+    <div class="lesson">❤️ Be Kind</div>
+    <div class="lesson">🎯 Stay Focused</div>
+    <div class="lesson">👨‍👩‍👧 Family First</div>
+    <div class="lesson">😌 Stay Calm</div>
+    <div class="lesson">📚 Keep Learning</div>
+    <div class="lesson">⭐ Be Honest</div>
+    <div class="lesson">🌟 Believe In Yourself</div>
+    <div class="lesson">😊 Never Give Up</div>
+
+  </div>
+</section>
+
+<section class="reveal">
+  <h2>Favorite Memories</h2>
+
+  <div class="gallery">
+
+    <div class="memory">
+      <img src="dad1.jpg" alt="">
+      <span>Family Vacation</span>
+    </div>
+
+    <div class="memory">
+      <img src="dad3.jpg" alt="">
+      <span>Weekend Adventures</span>
+    </div>
+
+    <div class="memory">
+      <img src="dad2.jpg" alt="">
+      <span>Life Lessons</span>
+    </div>
+
+  </div>
+</section>
+
+<section class="reveal">
+  <h2>Letter To Dad</h2>
+
+  <div class="glass-card letter">
+    <p>
+      Dear Appa,
+      <br><br>
+
+      Thank you for every sacrifice, every lesson,
+      and every moment you've spent helping me become
+      who I am today.
+
+      <br><br>
+	
+      Sorry, for not listening your words and I realise my mistakes Hereafter I won't repeat this anymore❤️.
+
+      <br><br>
+
+      Your love, wisdom, and strength inspire me every
+      single day.
+
+      <br><br>
+
+      Happy Father's Day ❤️
+
+      <br><br>
+
+      Love,
+      <br>
+      Your Child
+    </p>
+  </div>
+
+  <button id="surpriseBtn">
+    🎁 Surprise Message
+  </button>
+</section>
+
+<footer>
+  Made with ❤️ for the World's Best Dad
+</footer>
+
+<div id="modal">
+
+  <div class="modal-content">
+
+    <h2>❤️ Thank You Dad ❤️</h2>
+
+    <p>
+      No matter how old I become,
+      I will always look up to you.
+      Thank you for being my hero.
+    </p>
+
+    <button id="closeModal">
+      Close
+    </button>
+
+  </div>
+
+</div>
+
+<script>
+// Typing Effect
+const text =
+"Thank you for your love, support, and guidance throughout my life ❤️";
+
+let i = 0;
+
+function typing() {
+  if (i < text.length) {
+    document.getElementById("typing").innerHTML += text.charAt(i);
+    i++;
+    setTimeout(typing, 50);
+  }
+}
+
+typing();
+
+// Floating Hearts
+const particles = document.getElementById("particles");
+
+for (let j = 0; j < 40; j++) {
+
+  const particle = document.createElement("div");
+
+  particle.classList.add("particle");
+
+  particle.innerHTML = "❤️";
+
+  particle.style.left = Math.random() * 100 + "vw";
+
+  particle.style.fontSize =
+    Math.random() * 20 + 10 + "px";
+
+  particle.style.animationDuration =
+    Math.random() * 10 + 8 + "s";
+
+  particles.appendChild(particle);
+}
+
+// Scroll Reveal
+const reveals = document.querySelectorAll(".reveal");
+
+function revealElements() {
+  reveals.forEach((el) => {
+
+    const top = el.getBoundingClientRect().top;
+
+    if (top < window.innerHeight - 100) {
+      el.classList.add("active");
+    }
+
+  });
+}
+
+window.addEventListener("scroll", revealElements);
+revealElements();
+
+// Modal
+const modal = document.getElementById("modal");
+
+document
+.getElementById("surpriseBtn")
+.addEventListener("click", () => {
+  modal.style.display = "flex";
+});
+
+document
+.getElementById("closeModal")
+.addEventListener("click", () => {
+  modal.style.display = "none";
+});
+
+window.addEventListener("click", (e) => {
+  if (e.target === modal) {
+    modal.style.display = "none";
+  }
+});
+</script>
+
+</body>
+</html>
